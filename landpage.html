@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopHub - Discover & Buy</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f3f3f3;
+    }
+
+    header {
+      background-color: #232f3e;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #febd69;
+    }
+
+    .nav {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .search-bar {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .search-bar input {
+      padding: 0.5rem;
+      border-radius: 4px;
+      border: none;
+      width: 180px;
+    }
+
+    .search-bar button {
+      background-color: #febd69;
+      border: none;
+      padding: 0.5rem 0.8rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .hero-section {
+      background-image: url('https://img.freepik.com/free-photo/composition-black-friday-shopping-cart-with-copy-space_23-2148667046.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 6rem 2rem;
+      text-align: left;
+      color: white;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .hero-section h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-section p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-section button {
+      background-color: #febd69;
+      color: black;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .products-section {
+      background-color: white;
+      padding: 2rem;
+      margin: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .products-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .products-header h2 {
+      color: #232f3e;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      padding: 1rem;
+      border-radius: 8px;
+      transition: 0.3s;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      max-width: 100%;
+      max-height: 180px;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+
+    .product-title {
+      font-weight: bold;
+      font-size: 1rem;
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-price {
+      color: #B12704;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #232f3e;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: #febd69;
+      text-decoration: none;
+      margin: 0 1rem;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">ShopHub</div>
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#">Deals</a>
+      <a href="#">Categories</a>
+      <a href="#">Cart</a>
+    </nav>
+    <form class="search-bar">
+      <input type="text" placeholder="Search products...">
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <section class="hero-section">
+    <div>
+      <h1>Summer Sale is Live!</h1>
+      <p>Get up to 50% off on top products. Hurry, limited time offer!</p>
+      <button>Shop Now</button>
+    </div>
+  </section>
+
+  <section class="products-section">
+    <div class="products-header">
+      <h2>Today's Deals</h2>
+      <a href="#">See All</a>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61SUj2aKoEL._AC_UF1000,1000_QL80_.jpg" alt="Wireless Headphones">
+        <div class="product-title">Sony WH-CH510 Wireless Headphones</div>
+        <div class="product-price">$59.99</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★★☆</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71Swqqe7XAL._AC_UF1000,1000_QL80_.jpg" alt="Smart Watch">
+        <div class="product-title">Noise ColorFit Pro 4 Smart Watch</div>
+        <div class="product-price">$79.95</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★☆☆</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/81QpkIctqPL._AC_UF1000,1000_QL80_.jpg" alt="4K TV">
+        <div class="product-title">Samsung 55" Smart 4K TV</div>
+        <div class="product-price">$649.00</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★★★</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61BGE6iu4AL._AC_UF1000,1000_QL80_.jpg" alt="Wireless Charger">
+        <div class="product-title">Portronics Wireless Charger</div>
+        <div class="product-price">$22.49</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★★☆</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71w3oJ7aWyL._AC_UF1000,1000_QL80_.jpg" alt="Bluetooth Speaker">
+        <div class="product-title">JBL Flip 6 Bluetooth Speaker</div>
+        <div class="product-price">$139.99</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★★☆</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61L1ItFgFHL._AC_UF1000,1000_QL80_.jpg" alt="Echo Dot">
+        <div class="product-title">Amazon Echo Dot 5th Gen</div>
+        <div class="product-price">$49.00</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★☆☆</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71WkDp--uqL._AC_UF1000,1000_QL80_.jpg" alt="Fire TV Stick">
+        <div class="product-title">Fire TV Stick 4K</div>
+        <div class="product-price">$39.95</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★★☆</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61XZQXFQeVL._AC_UF1000,1000_QL80_.jpg" alt="Kindle Reader">
+        <div class="product-title">All-new Kindle 16GB</div>
+        <div class="product-price">$99.00</div>
+        <div style='color: #f0c14b; font-size: 0.9rem;'>★★★★★</div>
+        <button style="margin-top: 0.5rem; background-color: #febd69; border: none; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer; font-weight: bold;">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ShopHub Inc. All rights reserved.</p>
+    <div>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
